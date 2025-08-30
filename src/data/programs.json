@@ -1,0 +1,90 @@
+[
+  {
+    "id": "1",
+    "title": "Tech Startup Accelerator Fund",
+    "industries": ["Technology", "Software", "SaaS"],
+    "stages": ["Seed", "Series A"],
+    "maxAmount": 500000,
+    "minAmount": 50000,
+    "tags": ["accelerator", "mentorship", "equity"],
+    "applyUrl": "https://techaccelerator.com/apply",
+    "notes": "Focuses on B2B SaaS companies with strong unit economics"
+  },
+  {
+    "id": "2",
+    "title": "Green Energy Innovation Grant",
+    "industries": ["Clean Energy", "Sustainability", "Renewable Energy"],
+    "stages": ["Pre-seed", "Seed"],
+    "maxAmount": 250000,
+    "minAmount": 25000,
+    "tags": ["grant", "non-dilutive", "climate"],
+    "applyUrl": "https://greenenergy.gov/grants",
+    "notes": "Supports innovative solutions for renewable energy and sustainability"
+  },
+  {
+    "id": "3",
+    "title": "Healthcare Innovation Fund",
+    "industries": ["Healthcare", "MedTech", "Digital Health"],
+    "stages": ["Seed", "Series A", "Series B"],
+    "maxAmount": 1000000,
+    "minAmount": 100000,
+    "tags": ["healthcare", "FDA", "clinical"],
+    "applyUrl": "https://healthcarefund.com/apply",
+    "notes": "Invests in breakthrough healthcare technologies and digital health solutions"
+  },
+  {
+    "id": "4",
+    "title": "Small Business Development Grant",
+    "industries": ["Retail", "Food & Beverage", "Services"],
+    "stages": ["Pre-seed", "Seed"],
+    "maxAmount": 100000,
+    "minAmount": 10000,
+    "tags": ["grant", "small-business", "local"],
+    "applyUrl": "https://sba.gov/grants",
+    "notes": "Designed for local small businesses and retail operations"
+  },
+  {
+    "id": "5",
+    "title": "FinTech Innovation Capital",
+    "industries": ["FinTech", "Financial Services", "Blockchain"],
+    "stages": ["Series A", "Series B", "Series C"],
+    "maxAmount": 2000000,
+    "minAmount": 250000,
+    "tags": ["fintech", "regulatory", "compliance"],
+    "applyUrl": "https://fintechcapital.com/invest",
+    "notes": "Specializes in financial technology companies with regulatory compliance"
+  },
+  {
+    "id": "6",
+    "title": "Education Technology Fund",
+    "industries": ["EdTech", "Education", "E-learning"],
+    "stages": ["Seed", "Series A"],
+    "maxAmount": 750000,
+    "minAmount": 75000,
+    "tags": ["edtech", "education", "online-learning"],
+    "applyUrl": "https://edtechfund.com/apply",
+    "notes": "Supports innovative educational technology and online learning platforms"
+  },
+  {
+    "id": "7",
+    "title": "Manufacturing Innovation Grant",
+    "industries": ["Manufacturing", "Industrial", "Hardware"],
+    "stages": ["Pre-seed", "Seed"],
+    "maxAmount": 300000,
+    "minAmount": 30000,
+    "tags": ["manufacturing", "hardware", "industrial"],
+    "applyUrl": "https://manufacturing.gov/grants",
+    "notes": "Funds innovative manufacturing processes and industrial hardware solutions"
+  },
+  {
+    "id": "8",
+    "title": "AI/ML Startup Accelerator",
+    "industries": ["Artificial Intelligence", "Machine Learning", "Data Science"],
+    "stages": ["Seed", "Series A"],
+    "maxAmount": 600000,
+    "minAmount": 60000,
+    "tags": ["ai", "ml", "data-science", "accelerator"],
+    "applyUrl": "https://aimlaccelerator.com/apply",
+    "notes": "Accelerates AI and machine learning startups with technical mentorship"
+  }
+]
