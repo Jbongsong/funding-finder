@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { matchPrograms } from '@/lib/match';
 import { SearchCriteria } from '@/lib/types';
-import programsData from '@/data/programs.json';
+import programs from '@/data/programs.json';
 
 export async function POST(request: NextRequest) {
   try {
@@ -17,7 +17,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Call matching function
-    const results = matchPrograms(programsData, { industry, stage, fundingNeed });
+    const results = matchPrograms(programs, { industry, stage, fundingNeed });
 
     return NextResponse.json({ results });
   } catch (error) {

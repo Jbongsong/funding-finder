@@ -1,3 +1,5 @@
+'use client';
+
 import { MatchResult } from '@/lib/types';
 
 interface ResultCardProps {
